@@ -132,7 +132,7 @@
       {
         "platform": "manufacturer",
         "url": "https://lectricebikes.com/products/xp-lite-lectric-blue-long-range-ebike",
-        "price_usd": 999,
+        "price_usd": 799,
         "shipping_usd": 0
       },
       {
@@ -178,16 +178,16 @@
       "firmware_ota": true,
       "fold_compact": true
     },
-    "price_usd": 999.0,
+    "price_usd": 799.0,
     "price_sources": [
       {
         "platform": "manufacturer",
         "platform_label": "Direct",
         "retailer": null,
         "url": "https://lectricebikes.com/products/xp-lite-lectric-blue-long-range-ebike",
-        "item_price_usd": 999.0,
+        "item_price_usd": 799.0,
         "shipping_usd": 0.0,
-        "landed_usd": 999.0,
+        "landed_usd": 799.0,
         "delivery_note": "Direct ship",
         "rewards_note": null,
         "is_search_url": false,
@@ -208,7 +208,7 @@
         "price_display": "Check store"
       }
     ],
-    "landed_price_usd": 999.0,
+    "landed_price_usd": 799.0,
     "best_buy_url": "https://lectricebikes.com/products/xp-lite-lectric-blue-long-range-ebike",
     "best_buy_platform": "Direct",
     "best_buy_shipping_usd": 0.0,
@@ -467,7 +467,7 @@
       "e_bike_class": 2
     },
     "vs_baseline": {
-      "price_multiplier": 3.5,
+      "price_multiplier": 2.8,
       "speed_delta_mph": 5,
       "weight_delta_lb": 16.5,
       "brake_upgrade": true,
@@ -862,12 +862,12 @@
     },
     "ul_certified": true,
     "speed_limiter": true,
-    "catalog_note": "Keep Class 2 / 20 mph. Folder reviews still treat this as the sub-$1k pick.",
+    "catalog_note": "Keep Class 2 / 20 mph. Holiday Lite from ~$795; this 02 listing ~$895.",
     "sources": [
       {
         "platform": "manufacturer",
         "url": "https://ride1up.com/product/portola/",
-        "price_usd": 945,
+        "price_usd": 895,
         "shipping_usd": 0
       },
       {
@@ -918,16 +918,16 @@
     "features": {
       "fold_compact": true
     },
-    "price_usd": 945.0,
+    "price_usd": 895.0,
     "price_sources": [
       {
         "platform": "manufacturer",
         "platform_label": "Direct",
         "retailer": null,
         "url": "https://ride1up.com/product/portola/",
-        "item_price_usd": 945.0,
+        "item_price_usd": 895.0,
         "shipping_usd": 0.0,
-        "landed_usd": 945.0,
+        "landed_usd": 895.0,
         "delivery_note": "Direct ship",
         "rewards_note": null,
         "is_search_url": false,
@@ -948,7 +948,7 @@
         "price_display": "Check store"
       }
     ],
-    "landed_price_usd": 945.0,
+    "landed_price_usd": 895.0,
     "best_buy_url": "https://ride1up.com/product/portola/",
     "best_buy_platform": "Direct",
     "best_buy_shipping_usd": 0.0,
@@ -1207,7 +1207,7 @@
       "e_bike_class": 2
     },
     "vs_baseline": {
-      "price_multiplier": 3.3,
+      "price_multiplier": 3.1,
       "speed_delta_mph": 5,
       "weight_delta_lb": 28.5,
       "brake_upgrade": true,
@@ -6298,6 +6298,1883 @@
     "friend_recommended": false
   },
   {
+    "id": "gotrax-gks-mini",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "kids_scooter": true,
+    "brand": "Gotrax",
+    "model": "GKS Mini",
+    "parser": "generic",
+    "max_speed_mph": 7.5,
+    "motor_w": 150,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": false,
+      "rear": true
+    },
+    "ul_certified": true,
+    "catalog_note": "Holiday pick ~$100. Ages 6-12, 7.5 mph, black. Too slow for a street commute; backyard / driveway / parent-supervised block. Skip pink; buy black.",
+    "sources": [
+      {
+        "platform": "manufacturer",
+        "url": "https://www.amazon.com/Gotrax-Electric-Throttle-Assemble-All-Metal/dp/B0FKN4CQNL",
+        "price_usd": 100,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      },
+      {
+        "platform": "local",
+        "url": "https://maninam-motor.com/",
+        "retailer": "maninam_motor",
+        "retailer_label": "Maninam Motor",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "family": "black"
+      }
+    ],
+    "features": {
+      "fold_compact": false,
+      "ip_rating": "IPX4"
+    },
+    "image_url": "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808",
+    "image_urls": [
+      "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-6755758.jpg?v=1776112319"
+    ],
+    "battery_voltage_v": 25,
+    "battery_capacity_ah": 2.5,
+    "battery_range_miles_throttle": 4,
+    "battery_charge_hours": 6,
+    "battery_charge_method": "onboard",
+    "battery_charge_notes": "Kids pack ~3.75 mi",
+    "battery_wh": 62,
+    "weight_lb": 16.3,
+    "weight_notes": "Gotrax GKS Mini",
+    "price_usd": 100.0,
+    "price_sources": [
+      {
+        "platform": "manufacturer",
+        "platform_label": "Direct",
+        "retailer": null,
+        "url": "https://www.amazon.com/Gotrax-Electric-Throttle-Assemble-All-Metal/dp/B0FKN4CQNL",
+        "item_price_usd": 100.0,
+        "shipping_usd": 0.0,
+        "landed_usd": 100.0,
+        "delivery_note": "Direct ship",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Maninam Motor",
+        "retailer": "maninam_motor",
+        "url": "https://maninam-motor.com/",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 100.0,
+    "best_buy_url": "https://www.amazon.com/Gotrax-Electric-Throttle-Assemble-All-Metal/dp/B0FKN4CQNL",
+    "best_buy_platform": "Direct",
+    "best_buy_shipping_usd": 0.0,
+    "best_buy_delivery": "Direct ship",
+    "safety_score": 58,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 7.5,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": "IPX4",
+        "ok": false
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "IPX4",
+        "ok": false
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 0,
+      "feature_count": 0,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 0,
+        "audio": 0,
+        "luxury": 0
+      },
+      "perks_label": "\u2014",
+      "has_app": false,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": false,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": true,
+      "issues": [
+        "Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC \u00a721235).",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "Add lights for night rides (CVC \u00a721201 applies to scooters on roads)",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "warning",
+          "text": "Not a CA street commute"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 0.3,
+      "speed_delta_mph": -7.5,
+      "weight_delta_lb": -16.2,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
+    "id": "segway-c2-go",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "kids_scooter": true,
+    "brand": "Segway",
+    "model": "C2 Go",
+    "parser": "generic",
+    "max_speed_mph": 10,
+    "motor_w": 120,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": true,
+      "rear": true
+    },
+    "ul_certified": true,
+    "catalog_note": "Ages 6-10, 3'8\"-4'9\", 110 lb, 10 mph. Rear fender brake, no hand lever. Holiday ~$127. Small 10-year-old only.",
+    "sources": [
+      {
+        "platform": "manufacturer",
+        "url": "https://store.segway.com/ninebot-ekickscooter-c2-go",
+        "price_usd": 127,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      },
+      {
+        "platform": "local",
+        "url": "https://maninam-motor.com/",
+        "retailer": "maninam_motor",
+        "retailer_label": "Maninam Motor",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "family": "black"
+      }
+    ],
+    "features": {
+      "fold_compact": false,
+      "ip_rating": "IPX4"
+    },
+    "image_url": "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png",
+    "battery_voltage_v": 21.6,
+    "battery_capacity_ah": 2.55,
+    "battery_range_miles_throttle": 9,
+    "battery_charge_hours": 5.5,
+    "battery_charge_method": "onboard",
+    "battery_charge_notes": "56 Wh",
+    "battery_wh": 55,
+    "weight_lb": 16.5,
+    "weight_notes": "Segway C2 Go",
+    "price_usd": 127.0,
+    "price_sources": [
+      {
+        "platform": "manufacturer",
+        "platform_label": "Direct",
+        "retailer": null,
+        "url": "https://store.segway.com/ninebot-ekickscooter-c2-go",
+        "item_price_usd": 127.0,
+        "shipping_usd": 0.0,
+        "landed_usd": 127.0,
+        "delivery_note": "Direct ship",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Maninam Motor",
+        "retailer": "maninam_motor",
+        "url": "https://maninam-motor.com/",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 127.0,
+    "best_buy_url": "https://store.segway.com/ninebot-ekickscooter-c2-go",
+    "best_buy_platform": "Direct",
+    "best_buy_shipping_usd": 0.0,
+    "best_buy_delivery": "Direct ship",
+    "safety_score": 68,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 10,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": "IPX4",
+        "ok": false
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "IPX4",
+        "ok": false
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 0,
+      "feature_count": 0,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 0,
+        "audio": 0,
+        "luxury": 0
+      },
+      "perks_label": "\u2014",
+      "has_app": false,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": false,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": true,
+      "issues": [
+        "Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC \u00a721235).",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "warning",
+          "text": "Not a CA street commute"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 0.4,
+      "speed_delta_mph": -5,
+      "weight_delta_lb": -16.0,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
+    "id": "segway-c2-lite",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "kids_scooter": true,
+    "brand": "Segway",
+    "model": "C2 Lite",
+    "parser": "generic",
+    "max_speed_mph": 9.9,
+    "motor_w": 130,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": true,
+      "rear": true
+    },
+    "ul_certified": true,
+    "catalog_note": "Ages 6-10, up to 4'8\" / 110 lb, 9.9 mph. Holiday ~$160. Fits a smaller 10-year-old. Black/blue, not pink.",
+    "sources": [
+      {
+        "platform": "manufacturer",
+        "url": "https://store.segway.com/ninebot-ekickscooter-c2-lite",
+        "price_usd": 160,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      },
+      {
+        "platform": "local",
+        "url": "https://maninam-motor.com/",
+        "retailer": "maninam_motor",
+        "retailer_label": "Maninam Motor",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "family": "black"
+      },
+      {
+        "name": "Blue accent",
+        "family": "blue"
+      }
+    ],
+    "features": {
+      "fold_compact": false,
+      "ip_rating": "IPX4"
+    },
+    "image_url": "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png",
+    "battery_voltage_v": 21.6,
+    "battery_capacity_ah": 2.55,
+    "battery_range_miles_throttle": 6,
+    "battery_charge_hours": 5,
+    "battery_charge_method": "onboard",
+    "battery_charge_notes": "~56 Wh",
+    "battery_wh": 55,
+    "weight_lb": 23,
+    "weight_notes": "Segway C2 Lite ~23 lb",
+    "price_usd": 160.0,
+    "price_sources": [
+      {
+        "platform": "manufacturer",
+        "platform_label": "Direct",
+        "retailer": null,
+        "url": "https://store.segway.com/ninebot-ekickscooter-c2-lite",
+        "item_price_usd": 160.0,
+        "shipping_usd": 0.0,
+        "landed_usd": 160.0,
+        "delivery_note": "Direct ship",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Maninam Motor",
+        "retailer": "maninam_motor",
+        "url": "https://maninam-motor.com/",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 160.0,
+    "best_buy_url": "https://store.segway.com/ninebot-ekickscooter-c2-lite",
+    "best_buy_platform": "Direct",
+    "best_buy_shipping_usd": 0.0,
+    "best_buy_delivery": "Direct ship",
+    "safety_score": 68,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 9.9,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": "IPX4",
+        "ok": false
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "IPX4",
+        "ok": false
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 0,
+      "feature_count": 0,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 0,
+        "audio": 0,
+        "luxury": 0
+      },
+      "perks_label": "\u2014",
+      "has_app": false,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": false,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": true,
+      "issues": [
+        "Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC \u00a721235).",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "warning",
+          "text": "Not a CA street commute"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 0.6,
+      "speed_delta_mph": -5.1,
+      "weight_delta_lb": -9.5,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
+    "id": "segway-c2-pro",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "kids_scooter": true,
+    "brand": "Segway",
+    "model": "C2 Pro",
+    "parser": "generic",
+    "max_speed_mph": 12.4,
+    "motor_w": 150,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": true,
+      "rear": true
+    },
+    "ul_certified": true,
+    "catalog_note": "Best 10-year-old gift in this catalog. Ages 9+, 3'8\"-5'6\", 132 lb, 12.4 mph. App speed lock. Holiday $237 (was $300). Black with blue accents.",
+    "sources": [
+      {
+        "platform": "manufacturer",
+        "url": "https://store.segway.com/ninebot-ekickscooter-c2-pro",
+        "price_usd": 237,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      },
+      {
+        "platform": "local",
+        "url": "https://maninam-motor.com/",
+        "retailer": "maninam_motor",
+        "retailer_label": "Maninam Motor",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "family": "black"
+      },
+      {
+        "name": "Blue accent",
+        "family": "blue"
+      }
+    ],
+    "features": {
+      "companion_app": true,
+      "fold_compact": true,
+      "bluetooth_speaker": true,
+      "ip_rating": "IPX4"
+    },
+    "image_url": "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png",
+    "battery_voltage_v": 21.6,
+    "battery_capacity_ah": 5,
+    "battery_range_miles_throttle": 9,
+    "battery_charge_hours": 5,
+    "battery_charge_method": "onboard",
+    "battery_charge_notes": "108 Wh",
+    "battery_wh": 108,
+    "weight_lb": 23.6,
+    "weight_notes": "Segway C2 Pro",
+    "price_usd": 237.0,
+    "price_sources": [
+      {
+        "platform": "manufacturer",
+        "platform_label": "Direct",
+        "retailer": null,
+        "url": "https://store.segway.com/ninebot-ekickscooter-c2-pro",
+        "item_price_usd": 237.0,
+        "shipping_usd": 0.0,
+        "landed_usd": 237.0,
+        "delivery_note": "Direct ship",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Maninam Motor",
+        "retailer": "maninam_motor",
+        "url": "https://maninam-motor.com/",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 237.0,
+    "best_buy_url": "https://store.segway.com/ninebot-ekickscooter-c2-pro",
+    "best_buy_platform": "Direct",
+    "best_buy_shipping_usd": 0.0,
+    "best_buy_delivery": "Direct ship",
+    "safety_score": 68,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 12.4,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": "IPX4",
+        "ok": false
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "IPX4",
+        "ok": false
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 18,
+      "feature_count": 3,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 1,
+        "audio": 1,
+        "luxury": 1
+      },
+      "perks_label": "Companion app (iOS/Android) \u00b7 Built-in Bluetooth speaker \u00b7 Compact fold",
+      "has_app": true,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": true,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": true,
+      "issues": [
+        "Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC \u00a721235).",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "warning",
+          "text": "Not a CA street commute"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 0.8,
+      "speed_delta_mph": -2.5999999999999996,
+      "weight_delta_lb": -8.9,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
+    "id": "gyroor-h30-max",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "kids_scooter": true,
+    "brand": "Gyroor",
+    "model": "H30 Max",
+    "parser": "generic",
+    "max_speed_mph": 10,
+    "motor_w": 150,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": true,
+      "rear": true
+    },
+    "ul_certified": true,
+    "catalog_note": "Budget 6-12 pick. 6/8/10 mph modes, 132 lb. Holiday ~$178. Buy gray or black, not pink.",
+    "sources": [
+      {
+        "platform": "manufacturer",
+        "url": "https://www.amazon.com/s?k=Gyroor+H30+Max+kids+electric+scooter",
+        "price_usd": 178,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      },
+      {
+        "platform": "local",
+        "url": "https://maninam-motor.com/",
+        "retailer": "maninam_motor",
+        "retailer_label": "Maninam Motor",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Gray",
+        "family": "gray"
+      },
+      {
+        "name": "Black",
+        "family": "black"
+      }
+    ],
+    "features": {
+      "fold_compact": true,
+      "ip_rating": "IPX4"
+    },
+    "image_url": "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808",
+    "battery_voltage_v": 24,
+    "battery_capacity_ah": 4,
+    "battery_range_miles_throttle": 10,
+    "battery_charge_hours": 5,
+    "battery_charge_method": "onboard",
+    "battery_charge_notes": "Kids listing",
+    "battery_wh": 96,
+    "weight_lb": 22,
+    "weight_notes": "Gyroor H30 Max listing",
+    "price_usd": 178.0,
+    "price_sources": [
+      {
+        "platform": "manual",
+        "platform_label": "Listed",
+        "url": null,
+        "item_price_usd": 178.0,
+        "shipping_usd": 0,
+        "landed_usd": 178.0,
+        "delivery_note": "Price estimate",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Maninam Motor",
+        "retailer": "maninam_motor",
+        "url": "https://maninam-motor.com/",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 178.0,
+    "best_buy_url": null,
+    "best_buy_platform": "Listed",
+    "best_buy_shipping_usd": 0,
+    "best_buy_delivery": "Price estimate",
+    "safety_score": 68,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 10,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": "IPX4",
+        "ok": false
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "IPX4",
+        "ok": false
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 3,
+      "feature_count": 1,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 0,
+        "audio": 0,
+        "luxury": 1
+      },
+      "perks_label": "Compact fold",
+      "has_app": false,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": false,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": true,
+      "issues": [
+        "Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC \u00a721235).",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "warning",
+          "text": "Not a CA street commute"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 0.6,
+      "speed_delta_mph": -5,
+      "weight_delta_lb": -10.5,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
     "id": "gotrax-g4",
     "tier": "scooter",
     "vehicle_type": "scooter",
@@ -6312,6 +8189,7 @@
       "rear": true
     },
     "ul_certified": true,
+    "catalog_note": "Holiday ~$469. Adult 20 mph commuter. Not a 10-year-old first scooter.",
     "sources": [
       {
         "platform": "manufacturer",
@@ -6649,14 +8527,19 @@
       "is_smart": true
     },
     "legal": {
-      "legal_for_age": true,
+      "legal_for_age": false,
       "issues": [
+        "Motorized scooter on CA streets: 16+ with license or permit (CVC \u00a721235)",
         "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
         "Many HB paths cap scooters at 10 mph \u2014 ride slower near pedestrians",
         "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
         "UL-certified battery strongly recommended for charging safety"
       ],
       "badges": [
+        {
+          "type": "danger",
+          "text": "Illegal on streets under 16"
+        },
         {
           "type": "warning",
           "text": "Helmet required"
@@ -6680,6 +8563,383 @@
     "friend_recommended": false
   },
   {
+    "id": "segway-e2-plus-ii",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "brand": "Segway",
+    "model": "E2 Plus II",
+    "parser": "generic",
+    "max_speed_mph": 15.5,
+    "motor_w": 300,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": true,
+      "rear": true
+    },
+    "ul_certified": true,
+    "catalog_note": "Holiday ~$300. 15.5 mph, 36 lb. Teen/adult commuter under $500. CA street scooter still 16+ with license.",
+    "sources": [
+      {
+        "platform": "manufacturer",
+        "url": "https://store.segway.com/kickscooter-e2-plus-ii",
+        "price_usd": 300,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      },
+      {
+        "platform": "local",
+        "url": "https://maninam-motor.com/",
+        "retailer": "maninam_motor",
+        "retailer_label": "Maninam Motor",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Black",
+        "family": "black"
+      }
+    ],
+    "features": {
+      "companion_app": true,
+      "fold_compact": true,
+      "ip_rating": "IPX5"
+    },
+    "image_url": "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png",
+    "battery_voltage_v": 36,
+    "battery_capacity_ah": 7.5,
+    "battery_range_miles_throttle": 16,
+    "battery_charge_hours": 6,
+    "battery_charge_method": "onboard",
+    "battery_charge_notes": "Holiday E2 Plus II",
+    "battery_wh": 270,
+    "weight_lb": 36,
+    "weight_notes": "Segway E2 Plus II",
+    "price_usd": 300.0,
+    "price_sources": [
+      {
+        "platform": "manufacturer",
+        "platform_label": "Direct",
+        "retailer": null,
+        "url": "https://store.segway.com/kickscooter-e2-plus-ii",
+        "item_price_usd": 300.0,
+        "shipping_usd": 0.0,
+        "landed_usd": 300.0,
+        "delivery_note": "Direct ship",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Maninam Motor",
+        "retailer": "maninam_motor",
+        "url": "https://maninam-motor.com/",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 300.0,
+    "best_buy_url": "https://store.segway.com/kickscooter-e2-plus-ii",
+    "best_buy_platform": "Direct",
+    "best_buy_shipping_usd": 0.0,
+    "best_buy_delivery": "Direct ship",
+    "safety_score": 74,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 15.5,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": "IPX5",
+        "ok": true
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "IPX5",
+        "ok": true
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 16,
+      "feature_count": 3,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 1,
+        "audio": 0,
+        "luxury": 2
+      },
+      "perks_label": "Companion app (iOS/Android) \u00b7 Compact fold \u00b7 Water resistance IPX5+",
+      "has_app": true,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": false,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": false,
+      "issues": [
+        "Motorized scooter on CA streets: 16+ with license or permit (CVC \u00a721235)",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "Many HB paths cap scooters at 10 mph \u2014 ride slower near pedestrians",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "danger",
+          "text": "Illegal on streets under 16"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        },
+        {
+          "type": "warning",
+          "text": "Slow on beach paths"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 1.0,
+      "speed_delta_mph": 0.5,
+      "weight_delta_lb": 3.5,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
     "id": "segway-ninebot-f2",
     "tier": "scooter",
     "vehicle_type": "scooter",
@@ -6694,6 +8954,8 @@
       "rear": true
     },
     "ul_certified": true,
+    "deemphasize": true,
+    "catalog_note": "Over $500. Skip list this pass; look at E2 Plus II or G4 first.",
     "sources": [
       {
         "platform": "manufacturer",
@@ -7054,14 +9316,19 @@
       "is_smart": true
     },
     "legal": {
-      "legal_for_age": true,
+      "legal_for_age": false,
       "issues": [
+        "Motorized scooter on CA streets: 16+ with license or permit (CVC \u00a721235)",
         "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
         "Many HB paths cap scooters at 10 mph \u2014 ride slower near pedestrians",
         "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
         "UL-certified battery strongly recommended for charging safety"
       ],
       "badges": [
+        {
+          "type": "danger",
+          "text": "Illegal on streets under 16"
+        },
         {
           "type": "warning",
           "text": "Helmet required"
@@ -7099,6 +9366,8 @@
       "rear": true
     },
     "ul_certified": true,
+    "deemphasize": true,
+    "catalog_note": "Adult commuter over $500. Not this holiday pass.",
     "sources": [
       {
         "platform": "manufacturer",
@@ -7461,14 +9730,19 @@
       "is_smart": true
     },
     "legal": {
-      "legal_for_age": true,
+      "legal_for_age": false,
       "issues": [
+        "Motorized scooter on CA streets: 16+ with license or permit (CVC \u00a721235)",
         "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
         "Many HB paths cap scooters at 10 mph \u2014 ride slower near pedestrians",
         "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
         "UL-certified battery strongly recommended for charging safety"
       ],
       "badges": [
+        {
+          "type": "danger",
+          "text": "Illegal on streets under 16"
+        },
         {
           "type": "warning",
           "text": "Helmet required"
@@ -7506,6 +9780,8 @@
       "rear": true
     },
     "ul_certified": true,
+    "deemphasize": true,
+    "catalog_note": "$999 adult scooter. Skip list this pass.",
     "sources": [
       {
         "platform": "manufacturer",
@@ -7860,14 +10136,19 @@
       "is_smart": true
     },
     "legal": {
-      "legal_for_age": true,
+      "legal_for_age": false,
       "issues": [
+        "Motorized scooter on CA streets: 16+ with license or permit (CVC \u00a721235)",
         "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
         "Many HB paths cap scooters at 10 mph \u2014 ride slower near pedestrians",
         "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
         "UL-certified battery strongly recommended for charging safety"
       ],
       "badges": [
+        {
+          "type": "danger",
+          "text": "Illegal on streets under 16"
+        },
         {
           "type": "warning",
           "text": "Helmet required"
@@ -7905,6 +10186,8 @@
       "rear": true
     },
     "ul_certified": true,
+    "deemphasize": true,
+    "catalog_note": "$1299 adult scooter. Skip list this pass.",
     "sources": [
       {
         "platform": "manufacturer",
@@ -8251,8 +10534,9 @@
       "is_smart": true
     },
     "legal": {
-      "legal_for_age": true,
+      "legal_for_age": false,
       "issues": [
+        "Motorized scooter on CA streets: 16+ with license or permit (CVC \u00a721235)",
         "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
         "Many HB paths cap scooters at 10 mph \u2014 ride slower near pedestrians",
         "Over 20 mph \u2014 check local scooter ordinances before school commute",
@@ -8260,6 +10544,10 @@
         "UL-certified battery strongly recommended for charging safety"
       ],
       "badges": [
+        {
+          "type": "danger",
+          "text": "Illegal on streets under 16"
+        },
         {
           "type": "warning",
           "text": "Helmet required"
@@ -8301,6 +10589,8 @@
       "rear": true
     },
     "ul_certified": false,
+    "deemphasize": true,
+    "catalog_note": "No UL listed here. Over $500. Skip.",
     "sources": [
       {
         "platform": "manufacturer",
@@ -8647,14 +10937,19 @@
       "is_smart": true
     },
     "legal": {
-      "legal_for_age": true,
+      "legal_for_age": false,
       "issues": [
+        "Motorized scooter on CA streets: 16+ with license or permit (CVC \u00a721235)",
         "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
         "Many HB paths cap scooters at 10 mph \u2014 ride slower near pedestrians",
         "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
         "UL-certified battery strongly recommended for charging safety"
       ],
       "badges": [
+        {
+          "type": "danger",
+          "text": "Illegal on streets under 16"
+        },
         {
           "type": "warning",
           "text": "Helmet required"

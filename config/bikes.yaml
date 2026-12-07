@@ -15,7 +15,7 @@ bikes:
     sources:
       - platform: manufacturer
         url: "https://lectricebikes.com/products/xp-lite-lectric-blue-long-range-ebike"
-        price_usd: 999
+        price_usd: 799
         shipping_usd: 0
     colors:
       - {name: White, family: white}
@@ -55,11 +55,11 @@ bikes:
     lights: {front: true, rear: true}
     ul_certified: true
     speed_limiter: true
-    catalog_note: "Keep Class 2 / 20 mph. Folder reviews still treat this as the sub-$1k pick."
+    catalog_note: "Keep Class 2 / 20 mph. Holiday Lite from ~$795; this 02 listing ~$895."
     sources:
       - platform: manufacturer
         url: "https://ride1up.com/product/portola/"
-        price_usd: 945
+        price_usd: 895
         shipping_usd: 0
     colors:
       - {name: White, family: white}

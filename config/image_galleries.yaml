@@ -160,6 +160,26 @@ galleries:
     image_urls:
       - "https://www.firmstrong.com/cdn/shop/products/Firmstrong_Urban_Lady_Single_Speed_Beach_Cruiser_Bicycle_26-Inch_White_w__Pink_Rims_1024x1024.jpg?v=1463486850"
 
+  gotrax-gks-mini:
+    image_url: "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808"
+    image_urls:
+      - "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-6755758.jpg?v=1776112319"
+
+  segway-c2-go:
+    image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
+  segway-c2-lite:
+    image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
+  segway-c2-pro:
+    image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
+  gyroor-h30-max:
+    image_url: "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808"
+
+  segway-e2-plus-ii:
+    image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
   gotrax-g4:
     image_url: "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808"
     image_urls:

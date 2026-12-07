@@ -45,6 +45,15 @@ def _evaluate_scooter(bike: dict, rider_age: int = 12) -> dict:
     legal_for_age = True
     issues = []
     badges = []
+    kids = bool(bike.get("kids_scooter"))
+
+    if kids:
+        issues.append("Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC §21235).")
+        badges.append({"type": "warning", "text": "Not a CA street commute"})
+    elif rider_age < 16:
+        legal_for_age = False
+        issues.append("Motorized scooter on CA streets: 16+ with license or permit (CVC §21235)")
+        badges.append({"type": "danger", "text": "Illegal on streets under 16"})
 
     if rider_age < 18:
         issues.append("Helmet required under 18 on streets and bikeways (CVC §21212)")

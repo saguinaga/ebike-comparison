@@ -1482,7 +1482,10 @@
   }
 
   function evaluateBikeLegal(bike, age = 12) {
-    if (bike.vehicle_type === "scooter") return true;
+    if (bike.vehicle_type === "scooter") {
+      if (bike.kids_scooter) return true;
+      return age >= 16;
+    }
     const cls = bike.e_bike_class;
     if ((cls === 3 || cls === "3") && age < 16) return false;
     return true;

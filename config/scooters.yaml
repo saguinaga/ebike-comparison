@@ -1,5 +1,141 @@
-# E-scooters — smart / luxury features in `features:` block per model.
+# E-scooters. Christmas 2026: kids models first (sub $500, no pink).
+# kids_scooter: neighborhood / private property. CA street motorized scooter is still 16+ (CVC 21235).
 scooters:
+  - id: gotrax-gks-mini
+    tier: scooter
+    vehicle_type: scooter
+    kids_scooter: true
+    brand: Gotrax
+    model: "GKS Mini"
+    parser: generic
+    max_speed_mph: 7.5
+    motor_w: 150
+    brake_type: electronic_drum
+    lights: {front: false, rear: true}
+    ul_certified: true
+    catalog_note: "Holiday pick ~$100. Ages 6-12, 7.5 mph, black. Too slow for a street commute; backyard / driveway / parent-supervised block. Skip pink; buy black."
+    sources:
+      - platform: manufacturer
+        url: "https://www.amazon.com/Gotrax-Electric-Throttle-Assemble-All-Metal/dp/B0FKN4CQNL"
+        price_usd: 100
+        shipping_usd: 0
+    colors:
+      - {name: Black, family: black}
+    features:
+      fold_compact: false
+      ip_rating: "IPX4"
+    manual:
+      image_url: "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808"
+
+  - id: segway-c2-go
+    tier: scooter
+    vehicle_type: scooter
+    kids_scooter: true
+    brand: Segway
+    model: "C2 Go"
+    parser: generic
+    max_speed_mph: 10
+    motor_w: 120
+    brake_type: electronic_drum
+    lights: {front: true, rear: true}
+    ul_certified: true
+    catalog_note: "Ages 6-10, 3'8\"-4'9\", 110 lb, 10 mph. Rear fender brake, no hand lever. Holiday ~$127. Small 10-year-old only."
+    sources:
+      - platform: manufacturer
+        url: "https://store.segway.com/ninebot-ekickscooter-c2-go"
+        price_usd: 127
+        shipping_usd: 0
+    colors:
+      - {name: Black, family: black}
+    features:
+      fold_compact: false
+      ip_rating: "IPX4"
+    manual:
+      image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
+  - id: segway-c2-lite
+    tier: scooter
+    vehicle_type: scooter
+    kids_scooter: true
+    brand: Segway
+    model: "C2 Lite"
+    parser: generic
+    max_speed_mph: 9.9
+    motor_w: 130
+    brake_type: electronic_drum
+    lights: {front: true, rear: true}
+    ul_certified: true
+    catalog_note: "Ages 6-10, up to 4'8\" / 110 lb, 9.9 mph. Holiday ~$160. Fits a smaller 10-year-old. Black/blue, not pink."
+    sources:
+      - platform: manufacturer
+        url: "https://store.segway.com/ninebot-ekickscooter-c2-lite"
+        price_usd: 160
+        shipping_usd: 0
+    colors:
+      - {name: Black, family: black}
+      - {name: Blue accent, family: blue}
+    features:
+      fold_compact: false
+      ip_rating: "IPX4"
+    manual:
+      image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
+  - id: segway-c2-pro
+    tier: scooter
+    vehicle_type: scooter
+    kids_scooter: true
+    brand: Segway
+    model: "C2 Pro"
+    parser: generic
+    max_speed_mph: 12.4
+    motor_w: 150
+    brake_type: electronic_drum
+    lights: {front: true, rear: true}
+    ul_certified: true
+    catalog_note: "Best 10-year-old gift in this catalog. Ages 9+, 3'8\"-5'6\", 132 lb, 12.4 mph. App speed lock. Holiday $237 (was $300). Black with blue accents."
+    sources:
+      - platform: manufacturer
+        url: "https://store.segway.com/ninebot-ekickscooter-c2-pro"
+        price_usd: 237
+        shipping_usd: 0
+    colors:
+      - {name: Black, family: black}
+      - {name: Blue accent, family: blue}
+    features:
+      companion_app: true
+      fold_compact: true
+      bluetooth_speaker: true
+      ip_rating: "IPX4"
+    manual:
+      image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
+  - id: gyroor-h30-max
+    tier: scooter
+    vehicle_type: scooter
+    kids_scooter: true
+    brand: Gyroor
+    model: "H30 Max"
+    parser: generic
+    max_speed_mph: 10
+    motor_w: 150
+    brake_type: electronic_drum
+    lights: {front: true, rear: true}
+    ul_certified: true
+    catalog_note: "Budget 6-12 pick. 6/8/10 mph modes, 132 lb. Holiday ~$178. Buy gray or black, not pink."
+    sources:
+      - platform: manufacturer
+        url: "https://www.amazon.com/s?k=Gyroor+H30+Max+kids+electric+scooter"
+        price_usd: 178
+        shipping_usd: 0
+    colors:
+      - {name: Gray, family: gray}
+      - {name: Black, family: black}
+    features:
+      fold_compact: true
+      ip_rating: "IPX4"
+    manual:
+      image_url: "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808"
+
   - id: gotrax-g4
     tier: scooter
     vehicle_type: scooter
@@ -11,6 +147,7 @@ scooters:
     brake_type: electronic_disc
     lights: {front: true, rear: true}
     ul_certified: true
+    catalog_note: "Holiday ~$469. Adult 20 mph commuter. Not a 10-year-old first scooter."
     sources:
       - platform: manufacturer
         url: "https://gotrax.com/products/g4-electric-scooter-for-adults"
@@ -27,6 +164,32 @@ scooters:
     manual:
       image_url: "https://gotrax.com/cdn/shop/files/g4-electric-scooter-for-adults-9284598.jpg?v=1776169808"
 
+  - id: segway-e2-plus-ii
+    tier: scooter
+    vehicle_type: scooter
+    brand: Segway
+    model: "E2 Plus II"
+    parser: generic
+    max_speed_mph: 15.5
+    motor_w: 300
+    brake_type: electronic_drum
+    lights: {front: true, rear: true}
+    ul_certified: true
+    catalog_note: "Holiday ~$300. 15.5 mph, 36 lb. Teen/adult commuter under $500. CA street scooter still 16+ with license."
+    sources:
+      - platform: manufacturer
+        url: "https://store.segway.com/kickscooter-e2-plus-ii"
+        price_usd: 300
+        shipping_usd: 0
+    colors:
+      - {name: Black, family: black}
+    features:
+      companion_app: true
+      fold_compact: true
+      ip_rating: "IPX5"
+    manual:
+      image_url: "https://segway.imgix.net/catalog/product/cache/d3ec3723470ff918c92e447639eaf984/f/2/f2-1_2.png"
+
   - id: segway-ninebot-f2
     tier: scooter
     vehicle_type: scooter
@@ -38,6 +201,8 @@ scooters:
     brake_type: electronic_disc
     lights: {front: true, rear: true}
     ul_certified: true
+    deemphasize: true
+    catalog_note: "Over $500. Skip list this pass; look at E2 Plus II or G4 first."
     sources:
       - platform: manufacturer
         url: "https://store.segway.com/ninebot-kickscooter-f2"
@@ -70,6 +235,8 @@ scooters:
     brake_type: electronic_disc
     lights: {front: true, rear: true}
     ul_certified: true
+    deemphasize: true
+    catalog_note: "Adult commuter over $500. Not this holiday pass."
     sources:
       - platform: manufacturer
         url: "https://store.segway.com/ninebot-kickscooter-max-g2"
@@ -104,6 +271,8 @@ scooters:
     brake_type: electronic_disc
     lights: {front: true, rear: true}
     ul_certified: true
+    deemphasize: true
+    catalog_note: "$999 adult scooter. Skip list this pass."
     sources:
       - platform: manufacturer
         url: "https://shop.niu.com/products/niu-kqi3-max-electric-kick-scooter-for-adults"
@@ -141,6 +310,8 @@ scooters:
     brake_type: electronic_disc
     lights: {front: true, rear: true}
     ul_certified: true
+    deemphasize: true
+    catalog_note: "$1299 adult scooter. Skip list this pass."
     sources:
       - platform: manufacturer
         url: "https://apolloscooters.co/products/apollo-city-pro"
@@ -177,6 +348,8 @@ scooters:
     brake_type: electronic_disc
     lights: {front: true, rear: true}
     ul_certified: false
+    deemphasize: true
+    catalog_note: "No UL listed here. Over $500. Skip."
     sources:
       - platform: manufacturer
         url: "https://shop.unagiscooters.com/products/the-scooter"

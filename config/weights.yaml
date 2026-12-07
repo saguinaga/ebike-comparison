@@ -4,6 +4,30 @@ weights:
     weight_lb: 32.5
     notes: "Firmstrong product spec"
 
+  gotrax-gks-mini:
+    weight_lb: 16.3
+    notes: "Gotrax GKS Mini"
+
+  segway-c2-go:
+    weight_lb: 16.5
+    notes: "Segway C2 Go"
+
+  segway-c2-lite:
+    weight_lb: 23
+    notes: "Segway C2 Lite ~23 lb"
+
+  segway-c2-pro:
+    weight_lb: 23.6
+    notes: "Segway C2 Pro"
+
+  gyroor-h30-max:
+    weight_lb: 22
+    notes: "Gyroor H30 Max listing"
+
+  segway-e2-plus-ii:
+    weight_lb: 36
+    notes: "Segway E2 Plus II"
+
   lectric-xp-lite:
     weight_lb: 49
     notes: "Lectric XP Lite 2.0"

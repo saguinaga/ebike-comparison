@@ -124,6 +124,7 @@ def build(root: Path, min_bikes: int = 18) -> None:
             "battery_charge_method": b.get("battery_charge_method"),
             "battery_charge_notes": b.get("battery_charge_notes"),
             "vehicle_type": b.get("vehicle_type", "ebike"),
+            "kids_scooter": bool(b.get("kids_scooter")),
             "features": b.get("features", {}),
             "feature_checklist": b.get("feature_checklist", []),
             "feature_display": b.get("feature_display", {}),

@@ -8,6 +8,54 @@ batteries:
     charge_method: none
     charge_notes: "Pedal only — no battery"
 
+  gotrax-gks-mini:
+    voltage_v: 25
+    capacity_ah: 2.5
+    range_miles_throttle: 4
+    charge_hours: 6
+    charge_method: onboard
+    charge_notes: "Kids pack ~3.75 mi"
+
+  segway-c2-go:
+    voltage_v: 21.6
+    capacity_ah: 2.55
+    range_miles_throttle: 9
+    charge_hours: 5.5
+    charge_method: onboard
+    charge_notes: "56 Wh"
+
+  segway-c2-lite:
+    voltage_v: 21.6
+    capacity_ah: 2.55
+    range_miles_throttle: 6
+    charge_hours: 5
+    charge_method: onboard
+    charge_notes: "~56 Wh"
+
+  segway-c2-pro:
+    voltage_v: 21.6
+    capacity_ah: 5
+    range_miles_throttle: 9
+    charge_hours: 5
+    charge_method: onboard
+    charge_notes: "108 Wh"
+
+  gyroor-h30-max:
+    voltage_v: 24
+    capacity_ah: 4
+    range_miles_throttle: 10
+    charge_hours: 5
+    charge_method: onboard
+    charge_notes: "Kids listing"
+
+  segway-e2-plus-ii:
+    voltage_v: 36
+    capacity_ah: 7.5
+    range_miles_throttle: 16
+    charge_hours: 6
+    charge_method: onboard
+    charge_notes: "Holiday E2 Plus II"
+
   lectric-xp-lite:
     voltage_v: 48
     capacity_ah: 10.4
