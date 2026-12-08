@@ -42,7 +42,7 @@ scooters:
     catalog_note: "Ages 6-10, 3'8\"-4'9\", 110 lb, 10 mph. Rear fender brake, no hand lever. Holiday ~$127. Small 10-year-old only."
     sources:
       - platform: manufacturer
-        url: "https://store.segway.com/ninebot-ekickscooter-c2-go"
+        url: "https://store.segway.com/c2-go-kids-electric-scooter"
         price_usd: 127
         shipping_usd: 0
     colors:
@@ -178,7 +178,7 @@ scooters:
     catalog_note: "Holiday ~$300. 15.5 mph, 36 lb. Teen/adult commuter under $500. CA street scooter still 16+ with license."
     sources:
       - platform: manufacturer
-        url: "https://store.segway.com/kickscooter-e2-plus-ii"
+        url: "https://store.segway.com/ninebot-kickscooter-e2-plus-ii"
         price_usd: 300
         shipping_usd: 0
     colors:

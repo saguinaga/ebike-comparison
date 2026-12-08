@@ -6693,7 +6693,7 @@
     "sources": [
       {
         "platform": "manufacturer",
-        "url": "https://store.segway.com/ninebot-ekickscooter-c2-go",
+        "url": "https://store.segway.com/c2-go-kids-electric-scooter",
         "price_usd": 127,
         "shipping_usd": 0
       },
@@ -6740,7 +6740,7 @@
         "platform": "manufacturer",
         "platform_label": "Direct",
         "retailer": null,
-        "url": "https://store.segway.com/ninebot-ekickscooter-c2-go",
+        "url": "https://store.segway.com/c2-go-kids-electric-scooter",
         "item_price_usd": 127.0,
         "shipping_usd": 0.0,
         "landed_usd": 127.0,
@@ -6779,7 +6779,7 @@
       }
     ],
     "landed_price_usd": 127.0,
-    "best_buy_url": "https://store.segway.com/ninebot-ekickscooter-c2-go",
+    "best_buy_url": "https://store.segway.com/c2-go-kids-electric-scooter",
     "best_buy_platform": "Direct",
     "best_buy_shipping_usd": 0.0,
     "best_buy_delivery": "Direct ship",
@@ -8581,7 +8581,7 @@
     "sources": [
       {
         "platform": "manufacturer",
-        "url": "https://store.segway.com/kickscooter-e2-plus-ii",
+        "url": "https://store.segway.com/ninebot-kickscooter-e2-plus-ii",
         "price_usd": 300,
         "shipping_usd": 0
       },
@@ -8629,7 +8629,7 @@
         "platform": "manufacturer",
         "platform_label": "Direct",
         "retailer": null,
-        "url": "https://store.segway.com/kickscooter-e2-plus-ii",
+        "url": "https://store.segway.com/ninebot-kickscooter-e2-plus-ii",
         "item_price_usd": 300.0,
         "shipping_usd": 0.0,
         "landed_usd": 300.0,
@@ -8668,7 +8668,7 @@
       }
     ],
     "landed_price_usd": 300.0,
-    "best_buy_url": "https://store.segway.com/kickscooter-e2-plus-ii",
+    "best_buy_url": "https://store.segway.com/ninebot-kickscooter-e2-plus-ii",
     "best_buy_platform": "Direct",
     "best_buy_shipping_usd": 0.0,
     "best_buy_delivery": "Direct ship",
