@@ -4,6 +4,14 @@ weights:
     weight_lb: 32.5
     notes: "Firmstrong product spec"
 
+  aigo-e3-rainbow:
+    weight_lb: 18
+    notes: "Aigo E3 listing estimate"
+
+  razor-e90-green:
+    weight_lb: 32
+    notes: "Razor E90 steel frame ~32 lb"
+
   gotrax-gks-mini:
     weight_lb: 16.3
     notes: "Gotrax GKS Mini"

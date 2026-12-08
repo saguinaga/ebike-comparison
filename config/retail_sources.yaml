@@ -19,11 +19,15 @@ retailers:
     delivery_note: In-store · Huntington Beach
     url: "https://riding5.com/pages/huntington-beach"
 
-  maninam_motor:
-    platform: local
-    label: Maninam Motor
-    delivery_note: In-store · Huntington Beach
-    url: "https://maninam-motor.com/"
+  costco:
+    platform: costco
+    label: Costco
+    delivery_note: Costco.com · member warehouse return
+
+  walmart:
+    platform: walmart
+    label: Walmart
+    delivery_note: Walmart · ship or pickup
 
 # Shown on every product unless that retailer is already listed for the model.
 defaults:
@@ -33,11 +37,21 @@ defaults:
   scooter:
     - retailer: riding5_hb
       in_store_only: true
-    - retailer: maninam_motor
-      in_store_only: true
 
 # Verified product pages or brand-dealer pages (not search URLs).
 products:
+  aigo-e3-rainbow:
+    - retailer: costco
+      url: "https://www.costco.com/p/-/aigo-e3-rainbow-kids-electric-scooter/4000402707"
+      price_usd: 150
+      shipping_usd: 0
+
+  razor-e90-green:
+    - retailer: walmart
+      url: "https://www.walmart.com/ip/Razor-Black-Label-E90-Electric-Scooter-Green-for-Child-Ages-8-and-up-to-120-lbs-up-to-10-mph/646369283"
+      price_usd: 124
+      shipping_usd: 0
+
   segway-ninebot-max-g2:
     - retailer: target
       url: "https://www.target.com/p/segway-ninebot-max-g2-electric-scooter-black/-/A-94134000"

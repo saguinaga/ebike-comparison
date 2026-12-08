@@ -6298,6 +6298,692 @@
     "friend_recommended": false
   },
   {
+    "id": "aigo-e3-rainbow",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "kids_scooter": true,
+    "brand": "Aigo",
+    "model": "E3 Rainbow",
+    "parser": "generic",
+    "max_speed_mph": 9,
+    "motor_w": 130,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": true,
+      "rear": true
+    },
+    "ul_certified": true,
+    "catalog_note": "Costco kids scooter. Ages 6+, 9 mph, 154 lb, yellow (RGB deck lights, not a pink body). Dual brakes, fold. Warehouse stock varies.",
+    "sources": [
+      {
+        "platform": "costco",
+        "url": "https://www.costco.com/p/-/aigo-e3-rainbow-kids-electric-scooter/4000402707",
+        "price_usd": 150,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Yellow",
+        "family": "yellow"
+      }
+    ],
+    "features": {
+      "fold_compact": true,
+      "ip_rating": "IPX5"
+    },
+    "image_url": "https://gdx-assets.costco.com/adobe/assets/urn:aaid:aem:91719cd7-3732-4a24-9686-3ce85cdddb57/as/4000402707-847__1.avif?width=727&height=727&fit=contain",
+    "weight_lb": 18,
+    "weight_notes": "Aigo E3 listing estimate",
+    "price_usd": 150.0,
+    "price_sources": [
+      {
+        "platform": "costco",
+        "platform_label": "Costco",
+        "retailer": null,
+        "url": "https://www.costco.com/p/-/aigo-e3-rainbow-kids-electric-scooter/4000402707",
+        "item_price_usd": 150.0,
+        "shipping_usd": 0.0,
+        "landed_usd": 150.0,
+        "delivery_note": "Varies",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 150.0,
+    "best_buy_url": "https://www.costco.com/p/-/aigo-e3-rainbow-kids-electric-scooter/4000402707",
+    "best_buy_platform": "Costco",
+    "best_buy_shipping_usd": 0.0,
+    "best_buy_delivery": "Varies",
+    "safety_score": 76,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 9,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": "IPX5",
+        "ok": true
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": true,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "IPX5",
+        "ok": true
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 8,
+      "feature_count": 2,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 0,
+        "audio": 0,
+        "luxury": 2
+      },
+      "perks_label": "Compact fold \u00b7 Water resistance IPX5+",
+      "has_app": false,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": false,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": true,
+      "issues": [
+        "Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC \u00a721235).",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "warning",
+          "text": "Not a CA street commute"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 0.5,
+      "speed_delta_mph": -6,
+      "weight_delta_lb": -14.5,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
+    "id": "razor-e90-green",
+    "tier": "scooter",
+    "vehicle_type": "scooter",
+    "kids_scooter": true,
+    "brand": "Razor",
+    "model": "E90 Black Label",
+    "parser": "generic",
+    "max_speed_mph": 10,
+    "motor_w": 90,
+    "brake_type": "electronic_drum",
+    "lights": {
+      "front": false,
+      "rear": false
+    },
+    "ul_certified": false,
+    "catalog_note": "Walmart. Ages 8+, 120 lb, 10 mph, green. Steel frame, rear fender brake. Buy green, not pink. No UL 2272 on this listing.",
+    "sources": [
+      {
+        "platform": "walmart",
+        "url": "https://www.walmart.com/ip/Razor-Black-Label-E90-Electric-Scooter-Green-for-Child-Ages-8-and-up-to-120-lbs-up-to-10-mph/646369283",
+        "price_usd": 124,
+        "shipping_usd": 0
+      },
+      {
+        "platform": "local",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "retailer": "riding5_hb",
+        "retailer_label": "Riding5 (HB)",
+        "in_store_only": true,
+        "note": null
+      }
+    ],
+    "colors": [
+      {
+        "name": "Green",
+        "family": "green"
+      }
+    ],
+    "features": {
+      "fold_compact": false
+    },
+    "image_url": "https://i5.walmartimages.com/seo/Razor-Black-Label-E90-Electric-Scooter-Green-for-Child-Ages-8-and-up-to-120-lbs-up-to-10-mph_9cf1f543-2dce-4726-9aa3-d018eb059a1b.9fab5ab88eb88544bc6b94a828476109.png?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
+    "weight_lb": 32,
+    "weight_notes": "Razor E90 steel frame ~32 lb",
+    "price_usd": 124.0,
+    "price_sources": [
+      {
+        "platform": "walmart",
+        "platform_label": "Walmart",
+        "retailer": null,
+        "url": "https://www.walmart.com/ip/Razor-Black-Label-E90-Electric-Scooter-Green-for-Child-Ages-8-and-up-to-120-lbs-up-to-10-mph/646369283",
+        "item_price_usd": 124.0,
+        "shipping_usd": 0.0,
+        "landed_usd": 124.0,
+        "delivery_note": "Varies",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": false
+      },
+      {
+        "platform": "local",
+        "platform_label": "Riding5 (HB)",
+        "retailer": "riding5_hb",
+        "url": "https://riding5.com/pages/huntington-beach",
+        "item_price_usd": null,
+        "shipping_usd": 0,
+        "landed_usd": null,
+        "delivery_note": "In-store \u00b7 Huntington Beach",
+        "rewards_note": null,
+        "is_search_url": false,
+        "in_store_only": true,
+        "price_display": "Check store"
+      }
+    ],
+    "landed_price_usd": 124.0,
+    "best_buy_url": "https://www.walmart.com/ip/Razor-Black-Label-E90-Electric-Scooter-Green-for-Child-Ages-8-and-up-to-120-lbs-up-to-10-mph/646369283",
+    "best_buy_platform": "Walmart",
+    "best_buy_shipping_usd": 0.0,
+    "best_buy_delivery": "Varies",
+    "safety_score": 26,
+    "safety_checklist": [
+      {
+        "key": "brake_type",
+        "row_label": "Brakes",
+        "label": "Electronic Drum",
+        "value": "electronic_drum",
+        "ok": false
+      },
+      {
+        "key": "front_light",
+        "row_label": "Front light",
+        "label": "Front light",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "rear_light",
+        "row_label": "Rear light",
+        "label": "Rear light",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ul_cert",
+        "row_label": "UL battery cert",
+        "label": "UL battery cert",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "speed_limiter",
+        "row_label": "Speed limiter",
+        "label": "\u226420 mph",
+        "value": 10,
+        "ok": true
+      },
+      {
+        "key": "ip_rating",
+        "row_label": "Water resistant",
+        "label": "Water resistant",
+        "value": null,
+        "ok": false
+      },
+      {
+        "key": "reflectors",
+        "row_label": "Reflectors",
+        "label": "Reflectors",
+        "value": true,
+        "ok": true
+      }
+    ],
+    "feature_checklist": [
+      {
+        "key": "lock_builtin",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Built-in lock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "lock_cable",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Cable / U-lock mount",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "alarm",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Anti-theft alarm",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "immobilizer",
+        "group": "security",
+        "group_label": "Security",
+        "label": "Motor immobilizer",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "gps_tracking",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "GPS live tracking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "find_my",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Find My / location history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "geofence",
+        "group": "tracking",
+        "group_label": "Tracking",
+        "label": "Geofence alerts",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "companion_app",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Companion app (iOS/Android)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ride_history",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Ride stats & history",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "firmware_ota",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Over-the-air firmware updates",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "remote_lock",
+        "group": "app",
+        "group_label": "App & connectivity",
+        "label": "Remote lock / unlock",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "bluetooth_speaker",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Built-in Bluetooth speaker",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "phone_mount",
+        "group": "audio",
+        "group_label": "Audio & phone",
+        "label": "Phone mount included",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "suspension",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Suspension (front or dual)",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "regen_braking",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Regenerative braking",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "cruise_control",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Cruise control",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "turn_signals",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Turn signals",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "keyless_start",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Keyless / NFC start",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "fold_compact",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Compact fold",
+        "value": false,
+        "ok": false
+      },
+      {
+        "key": "ip_rating",
+        "group": "luxury",
+        "group_label": "Comfort & premium",
+        "label": "Water resistance IPX5+",
+        "value": "\u2014",
+        "ok": false
+      }
+    ],
+    "feature_display": {
+      "luxury_score": 0,
+      "feature_count": 0,
+      "by_group": {
+        "security": 0,
+        "tracking": 0,
+        "app": 0,
+        "audio": 0,
+        "luxury": 0
+      },
+      "perks_label": "\u2014",
+      "has_app": false,
+      "has_tracking": false,
+      "has_security": false,
+      "has_audio": false,
+      "is_smart": false
+    },
+    "legal": {
+      "legal_for_age": true,
+      "issues": [
+        "Kids model: private property or parent-supervised neighborhood. CA street motorized scooter still needs 16+ and a license/permit (CVC \u00a721235).",
+        "Helmet required under 18 on streets and bikeways (CVC \u00a721212)",
+        "Add lights for night rides (CVC \u00a721201 applies to scooters on roads)",
+        "No riding on sidewalks in many HB zones \u2014 use bike lanes or streets",
+        "UL-certified battery strongly recommended for charging safety"
+      ],
+      "badges": [
+        {
+          "type": "warning",
+          "text": "Not a CA street commute"
+        },
+        {
+          "type": "warning",
+          "text": "Helmet required"
+        }
+      ],
+      "e_bike_class": "scooter"
+    },
+    "vs_baseline": {
+      "price_multiplier": 0.4,
+      "speed_delta_mph": -5,
+      "weight_delta_lb": -0.5,
+      "brake_upgrade": true,
+      "baseline_model": "Urban Lady Single Speed - Women's 26\" Beach Cruiser",
+      "baseline_price": 289,
+      "baseline_weight_lb": 32.5
+    },
+    "friend_recommended": false
+  },
+  {
     "id": "gotrax-gks-mini",
     "tier": "scooter",
     "vehicle_type": "scooter",
@@ -6326,14 +7012,6 @@
         "url": "https://riding5.com/pages/huntington-beach",
         "retailer": "riding5_hb",
         "retailer_label": "Riding5 (HB)",
-        "in_store_only": true,
-        "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
         "in_store_only": true,
         "note": null
       }
@@ -6375,20 +7053,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -6704,14 +7368,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -6748,20 +7404,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -7076,14 +7718,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -7124,20 +7758,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -7452,14 +8072,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -7502,20 +8114,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -7830,14 +8428,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -7877,20 +8467,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -8204,14 +8780,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -8260,20 +8828,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -8592,14 +9146,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -8637,20 +9183,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -8978,14 +9510,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -9035,20 +9559,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -9390,14 +9900,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -9449,20 +9951,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -9796,14 +10284,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -9869,20 +10349,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -10202,14 +10668,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -10267,20 +10725,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
@@ -10605,14 +11049,6 @@
         "retailer_label": "Riding5 (HB)",
         "in_store_only": true,
         "note": null
-      },
-      {
-        "platform": "local",
-        "url": "https://maninam-motor.com/",
-        "retailer": "maninam_motor",
-        "retailer_label": "Maninam Motor",
-        "in_store_only": true,
-        "note": null
       }
     ],
     "colors": [
@@ -10670,20 +11106,6 @@
         "rewards_note": null,
         "is_search_url": false,
         "in_store_only": false
-      },
-      {
-        "platform": "local",
-        "platform_label": "Maninam Motor",
-        "retailer": "maninam_motor",
-        "url": "https://maninam-motor.com/",
-        "item_price_usd": null,
-        "shipping_usd": 0,
-        "landed_usd": null,
-        "delivery_note": "In-store \u00b7 Huntington Beach",
-        "rewards_note": null,
-        "is_search_url": false,
-        "in_store_only": true,
-        "price_display": "Check store"
       },
       {
         "platform": "local",
